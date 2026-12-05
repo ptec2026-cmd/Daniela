@@ -441,3 +441,48 @@ body {
   position: relative;
   z-index: 1;
 }
+/* ==================================
+   LEGIBILIDAD Y BRILLO PERLADO
+================================== */
+
+/* Textos generales */
+.eyebrow,
+.body-copy,
+.cover-copy,
+.cover-date,
+.date-line,
+.phone,
+.parents,
+.event-detail p,
+.dress-note,
+.footer > p {
+  text-shadow:
+    0 1px 2px rgba(255,255,255,.95),
+    0 0 8px rgba(255,255,255,.75);
+}
+
+/* Títulos principales */
+.script-heading,
+.cover h1,
+.name-lockup strong,
+.signature {
+  text-shadow:
+    0 1px 0 #fff,
+    0 2px 5px rgba(255,255,255,.95),
+    0 0 12px rgba(255,255,255,.85);
+}
+
+/* Números y textos del calendario */
+.calendar-card,
+.calendar-card span,
+.calendar-card p,
+.calendar-grid span,
+.countdown strong,
+.countdown span {
+  text-shadow: 0 1px 4px rgba(255,255,255,.85);
+}
+
+/* Textos de las fotografías */
+.photo-card figcaption {
+  text-shadow: 0 1px 5px rgba(255,255,255,.95);
+}
