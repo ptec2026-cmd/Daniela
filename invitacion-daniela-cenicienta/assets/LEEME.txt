@@ -1,0 +1,6 @@
+Coloca aquí los recursos de la invitación:
+- daniela-1.jpg
+- daniela-2.jpg
+- esto-es-amor.mp3 (solo si la familia cuenta con autorización para compartir ese audio)
+
+La página tiene fondos de galaxia, estrellas, destellos y carruaje dibujados con CSS/SVG; no necesita imágenes externas para esos efectos.
