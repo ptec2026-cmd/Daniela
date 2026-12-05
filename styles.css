@@ -8,3 +8,85 @@
   object-fit: contain;
   filter: drop-shadow(0 8px 15px rgba(0,0,0,.25));
 }
+
+/* =====================================
+   CIELO MÁGICO - ESTRELLAS FUGACES
+   Invitación de Darley
+===================================== */
+
+.stars::before,
+.stars::after {
+  content: "";
+  position: fixed;
+  top: 10%;
+  left: 85%;
+  width: 160px;
+  height: 2px;
+  pointer-events: none;
+  z-index: 10;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255,255,255,0.15),
+    #ffffff,
+    #fff0bd,
+    transparent
+  );
+
+  border-radius: 50%;
+  box-shadow: 0 0 8px #ffffff,
+              0 0 16px #fff0bd;
+
+  transform: rotate(-35deg);
+  opacity: 0;
+
+  animation: shootingStar 6s linear infinite;
+}
+
+/* Segunda estrella fugaz */
+.stars::after {
+  top: 35%;
+  left: 65%;
+  width: 110px;
+  animation-delay: 3.5s;
+  animation-duration: 8s;
+}
+
+/* Movimiento de las estrellas fugaces */
+@keyframes shootingStar {
+  0% {
+    transform: translate(0, 0) rotate(-35deg);
+    opacity: 0;
+  }
+
+  5% {
+    opacity: 1;
+  }
+
+  20% {
+    transform: translate(-45vw, 35vh) rotate(-35deg);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translate(-45vw, 35vh) rotate(-35deg);
+    opacity: 0;
+  }
+}
+
+/* Destellos adicionales */
+.sparkles {
+  pointer-events: none;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 520px) {
+  .stars::before {
+    width: 110px;
+  }
+
+  .stars::after {
+    width: 80px;
+  }
+}
