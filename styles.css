@@ -355,3 +355,89 @@
     top: 15px;
   }
 }
+/* ==================================
+   MARCO FLORAL AZUL Y DORADO
+   Acompaña toda la invitación
+================================== */
+
+main {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+/* Enredaderas decorativas detrás del contenido */
+main::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+
+  background-image: url("assets/marco.webp");
+  background-repeat: repeat-y;
+  background-position: center top;
+  background-size: 100% auto;
+
+  opacity: .48;
+}
+
+/* El contenido siempre queda por encima del marco */
+main > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 520px) {
+  main::before {
+    background-size: 100% auto;
+    opacity: .30;
+  }
+}
+/* =====================================
+   TRANSICIONES SUAVES ENTRE SECCIONES
+===================================== */
+
+/* Fondo continuo para toda la invitación */
+body {
+  background: linear-gradient(
+    180deg,
+    #b5d9f3 0%,
+    #eaf7ff 30%,
+    #c4e2f8 60%,
+    #eaf7ff 100%
+  ) !important;
+}
+
+/* Evitar bloques de color que producen cortes */
+.intro,
+.countdown-section,
+.event-section,
+.details-section,
+.rsvp-section,
+.footer {
+  background: transparent !important;
+}
+
+/* Quitar las franjas que generaban separaciones */
+.section::before,
+.section::after {
+  display: none !important;
+}
+
+/* Mantener la portada con su diseño original */
+.cover {
+  background: linear-gradient(
+    180deg,
+    #a9d2f0a8,
+    #e8f6ff88 55%,
+    #b6d9f2aa
+  ) !important;
+}
+
+/* Suavidad visual al recorrer la invitación */
+.section {
+  position: relative;
+  z-index: 1;
+}
