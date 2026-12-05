@@ -158,3 +158,35 @@
     margin-top: 8px;
   }
 }
+
+/* AJUSTES RESPONSIVE PARA CELULARES */
+@media (max-width: 520px) {
+
+  /* CALENDARIO: más ancho y mejor distribuido */
+  .calendar-card {
+    width: 94%;
+    max-width: 390px;
+    padding: 16px 10px !important;
+    margin: 22px auto !important;
+  }
+
+  .calendar-card table {
+    width: 100%;
+    table-layout: fixed;
+  }
+
+  /* HADA: un poco más grande */
+  .calendar-magic .fairy-calendar {
+    width: 145px !important;
+    max-width: 48% !important;
+    height: auto !important;
+  }
+
+  /* CARRUAJE: más visible en teléfono */
+  .carruaje-decorativo {
+    width: 145px !important;
+    max-width: 48% !important;
+    height: auto !important;
+    margin-top: 12px;
+  }
+}
