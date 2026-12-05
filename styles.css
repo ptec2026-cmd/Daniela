@@ -190,3 +190,97 @@
     margin-top: 12px;
   }
 }
+/* CARRUAJE MÁGICO - TAMAÑO RESPONSIVE */
+.rsvp-section .carruaje-decorativo {
+  display: block;
+  width: 220px !important;
+  max-width: 65% !important;
+  height: auto !important;
+  margin: 18px auto 0;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 12px rgba(40, 75, 130, .22));
+  animation: carruajeFlotante 4s ease-in-out infinite;
+}
+
+@media (max-width: 520px) {
+  .rsvp-section .carruaje-decorativo {
+    width: 195px !important;
+    max-width: 68% !important;
+    margin-top: 15px;
+  }
+}
+
+@media (max-width: 360px) {
+  .rsvp-section .carruaje-decorativo {
+    width: 175px !important;
+    max-width: 72% !important;
+  }
+}
+/* ESTRELLAS MÁGICAS EN LAS TARJETAS */
+.photo-card,
+.calendar-card,
+.countdown div,
+.event-card,
+.detail-block {
+  position: relative;
+  isolation: isolate;
+}
+
+/* Estrella principal de cuatro puntas */
+.photo-card::before,
+.calendar-card::before,
+.countdown div::before,
+.event-card::before,
+.detail-block::before {
+  content: "";
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  width: 13px;
+  height: 13px;
+  background: #fff;
+  clip-path: polygon(
+    50% 0%, 61% 39%, 100% 50%,
+    61% 61%, 50% 100%, 39% 61%,
+    0% 50%, 39% 39%
+  );
+  filter: drop-shadow(0 0 5px #fff);
+  pointer-events: none;
+  z-index: 5;
+  animation: estrellaTarjeta 2.5s ease-in-out infinite;
+}
+
+/* Segunda estrella más pequeña */
+.photo-card::after,
+.calendar-card::after,
+.countdown div::after,
+.event-card::after,
+.detail-block::after {
+  content: "";
+  position: absolute;
+  bottom: 13px;
+  left: 13px;
+  width: 9px;
+  height: 9px;
+  background: #fff0bd;
+  clip-path: polygon(
+    50% 0%, 61% 39%, 100% 50%,
+    61% 61%, 50% 100%, 39% 61%,
+    0% 50%, 39% 39%
+  );
+  filter: drop-shadow(0 0 5px #e7bd58);
+  pointer-events: none;
+  z-index: 5;
+  animation: estrellaTarjeta 3s ease-in-out infinite 1s;
+}
+
+@keyframes estrellaTarjeta {
+  0%, 100% {
+    opacity: .2;
+    transform: scale(.55) rotate(0deg);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.25) rotate(45deg);
+  }
+}
