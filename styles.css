@@ -486,3 +486,84 @@ body {
 .photo-card figcaption {
   text-shadow: 0 1px 5px rgba(255,255,255,.95);
 }
+/* =========================================
+   ILUMINACIÓN BLANCA INTENSA EN TODA LA LETRA
+========================================= */
+
+/* Halo perlado general */
+body :where(
+  h1, h2, h3, p, span, strong, i, a,
+  button, small, figcaption, label,
+  .eyebrow, .body-copy, .phone,
+  .date-line, .calendar-month,
+  .cover-date, .cover-copy,
+  .music-help, .dress-note,
+  .signature, .parents,
+  .event-detail, .countdown
+) {
+  -webkit-text-stroke: 0.35px rgba(255,255,255,.65);
+
+  text-shadow:
+    0 0 2px #fff,
+    0 0 4px rgba(255,255,255,1),
+    0 0 7px rgba(255,255,255,.95),
+    0 0 12px rgba(255,255,255,.85),
+    0 0 18px rgba(255,255,255,.65);
+}
+
+/* TEXTOS PEQUEÑOS: MÁS GRUESOS Y VISIBLES */
+.eyebrow,
+.tap-note,
+.phone,
+.music-help,
+small,
+figcaption,
+.calendar-month,
+.date-line,
+.countdown span,
+.event-detail p,
+.dress-note,
+.parents span,
+.cover-date {
+  font-weight: 700 !important;
+  letter-spacing: .8px;
+  -webkit-text-stroke: .45px rgba(255,255,255,.8);
+  text-shadow:
+    0 0 3px #fff,
+    0 0 6px #fff,
+    0 0 10px rgba(255,255,255,.95),
+    0 0 16px rgba(255,255,255,.8);
+}
+
+/* TÍTULOS: ILUMINACIÓN MÁS INTENSA */
+.script-heading,
+.cover h1,
+.name-lockup strong,
+.signature {
+  -webkit-text-stroke: .5px rgba(255,255,255,.75);
+  text-shadow:
+    0 0 3px #fff,
+    0 0 7px #fff,
+    0 0 13px rgba(255,255,255,1),
+    0 0 22px rgba(255,255,255,.9),
+    0 0 30px rgba(255,255,255,.65);
+}
+
+/* TEXTOS DE TARJETAS */
+.calendar-card,
+.event-card,
+.photo-card figcaption,
+.detail-block {
+  text-shadow:
+    0 0 3px rgba(255,255,255,.9),
+    0 0 8px rgba(255,255,255,.75);
+}
+
+/* BOTONES: LETRAS MÁS DEFINIDAS */
+.gold-button,
+.outline-button {
+  font-weight: 700 !important;
+  text-shadow:
+    0 0 3px #fff,
+    0 0 7px rgba(255,255,255,.9);
+}
